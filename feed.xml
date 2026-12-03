@@ -13,6 +13,36 @@
 <itunes:owner><itunes:name>Morning News</itunes:name></itunes:owner>
 <itunes:image href="https://kelvinho888.github.io/morning-news/cover.jpg"/>
 <item>
+<title>Morning News - 2026-12-03</title>
+<description>Selected stories for today:
+- Johor Bahru-Singapore RTS Link: First look inside Woodlands North station
+- PM Wong to visit Vietnam on Dec 3 to mark 30-year milestone of joint industrial park project
+- Two ex-project managers of engineering firm jailed for taking S$80,000 in bribes from supplier
+- Singapore Airlines backs Air India with up to US$936 million capital injection
+- Singapore will negotiate on US tariffs in good faith, won’t ‘surrender’ its national interests: Vivian Balakrishnan
+- Shuttered Crystal Jade central kitchen under MOM investigation for possible salary offences
+- Kim Jong‑un visits China
+- Rubio warns Europe of war spill‑over
+- NVIDIA CEO faces export‑control questions on Capitol Hill
+- Ukrainian asbestos risk rises after Russian attacks</description>
+<itunes:summary>Selected stories for today:
+- Johor Bahru-Singapore RTS Link: First look inside Woodlands North station
+- PM Wong to visit Vietnam on Dec 3 to mark 30-year milestone of joint industrial park project
+- Two ex-project managers of engineering firm jailed for taking S$80,000 in bribes from supplier
+- Singapore Airlines backs Air India with up to US$936 million capital injection
+- Singapore will negotiate on US tariffs in good faith, won’t ‘surrender’ its national interests: Vivian Balakrishnan
+- Shuttered Crystal Jade central kitchen under MOM investigation for possible salary offences
+- Kim Jong‑un visits China
+- Rubio warns Europe of war spill‑over
+- NVIDIA CEO faces export‑control questions on Capitol Hill
+- Ukrainian asbestos risk rises after Russian attacks</itunes:summary>
+<pubDate>Thu, 03 Dec 2026 10:56:46 +0800</pubDate>
+<guid isPermaLink="false">morning-news-2026-12-03</guid>
+<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-12-03.mp3" length="12493679" type="audio/mpeg"/>
+<itunes:duration>00:13:01</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Morning News - 2026-12-01</title>
 <description>Selected stories for today:
 - New family size requirements for buying, converting new jumbo flats from Dec 1: HDB
@@ -1282,42 +1312,6 @@ Page: https://www.undergroundgarage.com/shows-9-1/show-3-enter-the-dragon</itune
 <guid isPermaLink="false">morning-news-2026-10-20</guid>
 <enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-10-20.mp3" length="14564249" type="audio/mpeg"/>
 <itunes:duration>00:15:10</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>Morning News - 2026-10-17</title>
-<description>Selected stories for today:
-- Singapore&#x27;s non-oil exports surge 68.4% in September; growth driven by non-electronics shipments
-- Platform workers should not be penalised for delays during haze: Jasmin Lau
-- Singapore to send haze prevention notices to 7 companies in Indonesia responsible for fires
-- Road changes around AMK Hub for 18 months after unexpected obstructions halt MRT tunnelling works
-- Mental health practitioners call for lower or no parental consent age as more youths seek help
-- Malaysia&#x27;s economy grows 5.3% year-on-year in Q3: Advance estimate
-- Increase in attacks on oil tankers in the Strait of Hormuz
-- New metagenomics test speeds diagnosis for critically ill children
-- IMF, World Bank meetings wrap up, ESM warns of Middle East shock
-- Middle East shock lifts energy prices and global interest rates
-- Olive harvest in occupied West Bank becomes flashpoint for settler violence
-- Inflation pressures may force another Fed hike
-- US Treasury sell‑off could test European market stability</description>
-<itunes:summary>Selected stories for today:
-- Singapore&#x27;s non-oil exports surge 68.4% in September; growth driven by non-electronics shipments
-- Platform workers should not be penalised for delays during haze: Jasmin Lau
-- Singapore to send haze prevention notices to 7 companies in Indonesia responsible for fires
-- Road changes around AMK Hub for 18 months after unexpected obstructions halt MRT tunnelling works
-- Mental health practitioners call for lower or no parental consent age as more youths seek help
-- Malaysia&#x27;s economy grows 5.3% year-on-year in Q3: Advance estimate
-- Increase in attacks on oil tankers in the Strait of Hormuz
-- New metagenomics test speeds diagnosis for critically ill children
-- IMF, World Bank meetings wrap up, ESM warns of Middle East shock
-- Middle East shock lifts energy prices and global interest rates
-- Olive harvest in occupied West Bank becomes flashpoint for settler violence
-- Inflation pressures may force another Fed hike
-- US Treasury sell‑off could test European market stability</itunes:summary>
-<pubDate>Sat, 17 Oct 2026 07:52:10 +0800</pubDate>
-<guid isPermaLink="false">morning-news-2026-10-17</guid>
-<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-10-17.mp3" length="15411871" type="audio/mpeg"/>
-<itunes:duration>00:16:03</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
 </channel>
