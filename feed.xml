@@ -13,6 +13,32 @@
 <itunes:owner><itunes:name>Morning News</itunes:name></itunes:owner>
 <itunes:image href="https://kelvinho888.github.io/morning-news/cover.jpg"/>
 <item>
+<title>Morning News - 2026-12-04</title>
+<description>Selected stories for today:
+- Export controls threaten SE Asian data centers
+- El Nino intensifies, global impacts forecast
+- Fed expected to hike rates in December
+- Israeli opposition leader Gardi Eisencott&#x27;s coalition prospects hit by Naftali Bennett&#x27;s refusal
+- Nepal flood death toll rises to over 5,000
+- Australia Q3 GDP expands modestly
+- AI firms warn of encryption threats
+- Bloomberg Invest Tokyo Summit on AI volatility and capital flows</description>
+<itunes:summary>Selected stories for today:
+- Export controls threaten SE Asian data centers
+- El Nino intensifies, global impacts forecast
+- Fed expected to hike rates in December
+- Israeli opposition leader Gardi Eisencott&#x27;s coalition prospects hit by Naftali Bennett&#x27;s refusal
+- Nepal flood death toll rises to over 5,000
+- Australia Q3 GDP expands modestly
+- AI firms warn of encryption threats
+- Bloomberg Invest Tokyo Summit on AI volatility and capital flows</itunes:summary>
+<pubDate>Fri, 04 Dec 2026 10:56:45 +0800</pubDate>
+<guid isPermaLink="false">morning-news-2026-12-04</guid>
+<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-12-04.mp3" length="16422496" type="audio/mpeg"/>
+<itunes:duration>00:17:06</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Morning News - 2026-12-03</title>
 <description>Selected stories for today:
 - Johor Bahru-Singapore RTS Link: First look inside Woodlands North station
@@ -1276,42 +1302,6 @@ Page: https://www.undergroundgarage.com/shows-9-1/show-3-enter-the-dragon</itune
 <guid isPermaLink="false">morning-news-2026-10-21</guid>
 <enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-10-21.mp3" length="16562930" type="audio/mpeg"/>
 <itunes:duration>00:17:15</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>Morning News - 2026-10-20</title>
-<description>Selected stories for today:
-- Employers urged to share gains with workers as Singapore&#x27;s economy outperforms: National Wages Council
-- Singapore and Qatar renew energy pact to strengthen LNG cooperation, move towards strategic partnership
-- 3,000 year-long internships to be offered to tertiary students as AI reshapes entry-level jobs
-- Brother of convict in S$3 billion money laundering case jailed over receiving S$17.6 million
-- Singapore widens hunt for firms behind trans‑boundary haze
-- Weeks of haze are shrinking vegetables and driving up prices.
-- Vietnam signs free trade deal with four European nations
-- China&#x27;s economy picks up pace in Q3 as exports power uneven recovery
-- World Food Programme forced to cut Gaza aid
-- Deeper analysis of the Xi‑Trump summit and AI regulation
-- Bund Summit in Shanghai flags fragility of global macro environment
-- Haze threatens Southeast Asian farmland
-- French government orders curfews amid unrest</description>
-<itunes:summary>Selected stories for today:
-- Employers urged to share gains with workers as Singapore&#x27;s economy outperforms: National Wages Council
-- Singapore and Qatar renew energy pact to strengthen LNG cooperation, move towards strategic partnership
-- 3,000 year-long internships to be offered to tertiary students as AI reshapes entry-level jobs
-- Brother of convict in S$3 billion money laundering case jailed over receiving S$17.6 million
-- Singapore widens hunt for firms behind trans‑boundary haze
-- Weeks of haze are shrinking vegetables and driving up prices.
-- Vietnam signs free trade deal with four European nations
-- China&#x27;s economy picks up pace in Q3 as exports power uneven recovery
-- World Food Programme forced to cut Gaza aid
-- Deeper analysis of the Xi‑Trump summit and AI regulation
-- Bund Summit in Shanghai flags fragility of global macro environment
-- Haze threatens Southeast Asian farmland
-- French government orders curfews amid unrest</itunes:summary>
-<pubDate>Tue, 20 Oct 2026 06:24:42 +0800</pubDate>
-<guid isPermaLink="false">morning-news-2026-10-20</guid>
-<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-10-20.mp3" length="14564249" type="audio/mpeg"/>
-<itunes:duration>00:15:10</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
 </channel>
