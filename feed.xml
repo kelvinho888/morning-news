@@ -13,6 +13,44 @@
 <itunes:owner><itunes:name>Morning News</itunes:name></itunes:owner>
 <itunes:image href="https://kelvinho888.github.io/morning-news/cover.jpg"/>
 <item>
+<title>Morning News - 2026-12-05</title>
+<description>Selected stories for today:
+- Singapore unlikely to import electricity from Indonesia at proposed 27 US cents per kWh: METI
+- More families to pay lower preschool fees under new grant helping private operators join government scheme
+- StarHub, M1 pledge to maintain prices of selected low-cost plans for a year after merger
+- One dead, six injured after explosion at Jurong Island worksite
+- PM Wong to visit Ipoh for Malaysia-Singapore Leaders&#x27; Retreat
+- Heightened security in Indonesia’s Papua region as death toll from riots rises to 62
+- Central banks set to raise rates except RBA
+- Detailed report on Russian nuclear facility explosion
+- Korean chip stocks rally amid US semiconductor market shifts
+- Market prices a December Fed rate hike
+- National security hearing on Nvidia
+- Sarah Duterte impeachment trial in Philippines
+- Nvidia chips diverted to China sparks export‑control criticism
+- Former Philippine president Rodrigo Duterte on trial for crimes against humanity</description>
+<itunes:summary>Selected stories for today:
+- Singapore unlikely to import electricity from Indonesia at proposed 27 US cents per kWh: METI
+- More families to pay lower preschool fees under new grant helping private operators join government scheme
+- StarHub, M1 pledge to maintain prices of selected low-cost plans for a year after merger
+- One dead, six injured after explosion at Jurong Island worksite
+- PM Wong to visit Ipoh for Malaysia-Singapore Leaders&#x27; Retreat
+- Heightened security in Indonesia’s Papua region as death toll from riots rises to 62
+- Central banks set to raise rates except RBA
+- Detailed report on Russian nuclear facility explosion
+- Korean chip stocks rally amid US semiconductor market shifts
+- Market prices a December Fed rate hike
+- National security hearing on Nvidia
+- Sarah Duterte impeachment trial in Philippines
+- Nvidia chips diverted to China sparks export‑control criticism
+- Former Philippine president Rodrigo Duterte on trial for crimes against humanity</itunes:summary>
+<pubDate>Sat, 05 Dec 2026 13:53:25 +0800</pubDate>
+<guid isPermaLink="false">morning-news-2026-12-05</guid>
+<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-12-05.mp3" length="24751586" type="audio/mpeg"/>
+<itunes:duration>00:25:47</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Morning News - 2026-12-04</title>
 <description>Selected stories for today:
 - Export controls threaten SE Asian data centers
@@ -1266,42 +1304,6 @@ Page: https://www.undergroundgarage.com/shows-9-1/show-3-enter-the-dragon</itune
 <guid isPermaLink="false">morning-news-2026-10-22</guid>
 <enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-10-22.mp3" length="17973542" type="audio/mpeg"/>
 <itunes:duration>00:18:43</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>Morning News - 2026-10-21</title>
-<description>Selected stories for today:
-- MOM issues new guidelines for employers to adjust outdoor work based on hourly PM2.5 readings
-- Singtel fined S$1 million over mobile service disruptions in March that affected 720,000 users
-- Singapore and Qatar renew energy pact to strengthen LNG cooperation, move towards strategic partnership
-- MOH releases N95 mask stockpile to retailers amid increased demand
-- Malaysia de-registers main opposition bloc Perikatan Nasional as elections loom
-- Philippines summons China&#x27;s envoy over remarks conveying &#x27;threat&#x27;
-- Sudan drone attacks kill hundreds
-- US warnings of Russian attacks not reaching Ukraine
-- AI can predict cancer survival from a single photo
-- Citi ANZ conference highlights AI and bond yields
-- US moves to block agencies from using Chinese AI startup DeepSeek
-- Australian private‑credit warehouses see demand
-- Australian housing market expected to stabilise</description>
-<itunes:summary>Selected stories for today:
-- MOM issues new guidelines for employers to adjust outdoor work based on hourly PM2.5 readings
-- Singtel fined S$1 million over mobile service disruptions in March that affected 720,000 users
-- Singapore and Qatar renew energy pact to strengthen LNG cooperation, move towards strategic partnership
-- MOH releases N95 mask stockpile to retailers amid increased demand
-- Malaysia de-registers main opposition bloc Perikatan Nasional as elections loom
-- Philippines summons China&#x27;s envoy over remarks conveying &#x27;threat&#x27;
-- Sudan drone attacks kill hundreds
-- US warnings of Russian attacks not reaching Ukraine
-- AI can predict cancer survival from a single photo
-- Citi ANZ conference highlights AI and bond yields
-- US moves to block agencies from using Chinese AI startup DeepSeek
-- Australian private‑credit warehouses see demand
-- Australian housing market expected to stabilise</itunes:summary>
-<pubDate>Wed, 21 Oct 2026 08:38:40 +0800</pubDate>
-<guid isPermaLink="false">morning-news-2026-10-21</guid>
-<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-10-21.mp3" length="16562930" type="audio/mpeg"/>
-<itunes:duration>00:17:15</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
 </channel>
