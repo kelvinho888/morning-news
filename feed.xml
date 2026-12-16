@@ -13,6 +13,44 @@
 <itunes:owner><itunes:name>Morning News</itunes:name></itunes:owner>
 <itunes:image href="https://kelvinho888.github.io/morning-news/cover.jpg"/>
 <item>
+<title>Morning News - 2026-12-17</title>
+<description>Selected stories for today:
+- New private home sales rise 19.4% in November despite no new launches
+- Meta removes over 245,000 scam-linked accounts; Singapore police help disrupt over 21,700
+- Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident
+- Nearly 9 in 10 women in their 40s could undergo fewer mammograms with personalised screening: Study
+- New committee to boost Malay Muslim community’s economic resilience
+- DPM Gan congratulates new Indonesian Vice-President Andi Amran Sulaiman
+- Philippine VP Duterte believes she has proved her innocence ahead of impeachment verdict, spokesperson says
+- G20 summit focuses on AI safety, energy and nuclear power
+- Detailed coverage of the Belarus‑Ukraine prisoner exchange
+- Hezbollah protests enter third week in Lebanon
+- Afghanistan bans women from administering polio vaccines
+- NVIDIA chips to China compliance questions
+- Zelensky seeks European missile‑defence cooperation in Paris
+- China could retaliate over rare earth export controls</description>
+<itunes:summary>Selected stories for today:
+- New private home sales rise 19.4% in November despite no new launches
+- Meta removes over 245,000 scam-linked accounts; Singapore police help disrupt over 21,700
+- Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident
+- Nearly 9 in 10 women in their 40s could undergo fewer mammograms with personalised screening: Study
+- New committee to boost Malay Muslim community’s economic resilience
+- DPM Gan congratulates new Indonesian Vice-President Andi Amran Sulaiman
+- Philippine VP Duterte believes she has proved her innocence ahead of impeachment verdict, spokesperson says
+- G20 summit focuses on AI safety, energy and nuclear power
+- Detailed coverage of the Belarus‑Ukraine prisoner exchange
+- Hezbollah protests enter third week in Lebanon
+- Afghanistan bans women from administering polio vaccines
+- NVIDIA chips to China compliance questions
+- Zelensky seeks European missile‑defence cooperation in Paris
+- China could retaliate over rare earth export controls</itunes:summary>
+<pubDate>Thu, 17 Dec 2026 06:27:19 +0800</pubDate>
+<guid isPermaLink="false">morning-news-2026-12-17</guid>
+<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-12-17.mp3" length="20340027" type="audio/mpeg"/>
+<itunes:duration>00:21:11</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Morning News - 2026-12-16</title>
 <description>Selected stories for today:
 - Economists expect Singapore&#x27;s economy to grow 3.8% in 2027, flag potential AI bubble burst as key risk: MAS survey
@@ -1436,40 +1474,6 @@ Page: https://www.undergroundgarage.com/shows-9-1/show-3-enter-the-dragon</itune
 <guid isPermaLink="false">morning-news-2026-11-08</guid>
 <enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-11-08.mp3" length="19396275" type="audio/mpeg"/>
 <itunes:duration>00:20:12</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>Morning News - 2026-11-05</title>
-<description>Selected stories for today:
-- Proposed transboundary haze law penalties and parliamentary debate
-- Haze drives 20% rise in emergency department visits
-- NIMBY backlash over data center builds
-- Malaysia sees AI data‑centre boom straining resources
-- China&#x27;s potential yuan float
-- Central banks rate‑raising outlook
-- Israel&#x27;s election results and coalition talks
-- AI investment boom could add $10‑15 trillion in capex
-- PIMCO on AI financing and sovereign bond markets
-- Anthropic IPO discussion
-- Europe&#x27;s low growth and high debt
-- Devastating floods hit Nepal valleys</description>
-<itunes:summary>Selected stories for today:
-- Proposed transboundary haze law penalties and parliamentary debate
-- Haze drives 20% rise in emergency department visits
-- NIMBY backlash over data center builds
-- Malaysia sees AI data‑centre boom straining resources
-- China&#x27;s potential yuan float
-- Central banks rate‑raising outlook
-- Israel&#x27;s election results and coalition talks
-- AI investment boom could add $10‑15 trillion in capex
-- PIMCO on AI financing and sovereign bond markets
-- Anthropic IPO discussion
-- Europe&#x27;s low growth and high debt
-- Devastating floods hit Nepal valleys</itunes:summary>
-<pubDate>Thu, 05 Nov 2026 06:27:19 +0800</pubDate>
-<guid isPermaLink="false">morning-news-2026-11-05</guid>
-<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-11-05.mp3" length="14297591" type="audio/mpeg"/>
-<itunes:duration>00:14:54</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
 </channel>
