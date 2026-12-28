@@ -13,6 +13,40 @@
 <itunes:owner><itunes:name>Morning News</itunes:name></itunes:owner>
 <itunes:image href="https://kelvinho888.github.io/morning-news/cover.jpg"/>
 <item>
+<title>Morning News - 2026-12-27</title>
+<description>Selected stories for today:
+- Bedok South, Xilin and Sungei Bedok MRT stations open to cheers on Boxing Day
+- CTE-BKE bus incident: Family of driver who died after being shot by police asks for help to repatriate body
+- Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border
+- Malaysia to issue biometric digital IDs to foreigners using MyNIISe app from Jan 1
+- Sheikh Hasina Plans Imminent Return to Bangladesh
+- Asian Macro Outlook 2027: Inflation and Currency Risks
+- Japan&#x27;s record budget rides tax windfall, but long-term fiscal risks loom
+- China shares lab findings on MERS cases: WHO
+- Federal Reserve 2027 Interest Rate Outlook
+- China Warns of Disruption Over US AI Chip Curbs
+- Ceasefire Expires as Explosions Hit Kyiv
+- Finland Shoots Down Russian Cruise Missile</description>
+<itunes:summary>Selected stories for today:
+- Bedok South, Xilin and Sungei Bedok MRT stations open to cheers on Boxing Day
+- CTE-BKE bus incident: Family of driver who died after being shot by police asks for help to repatriate body
+- Major immigration system outage causes long queues across Malaysia, including at Johor-Singapore border
+- Malaysia to issue biometric digital IDs to foreigners using MyNIISe app from Jan 1
+- Sheikh Hasina Plans Imminent Return to Bangladesh
+- Asian Macro Outlook 2027: Inflation and Currency Risks
+- Japan&#x27;s record budget rides tax windfall, but long-term fiscal risks loom
+- China shares lab findings on MERS cases: WHO
+- Federal Reserve 2027 Interest Rate Outlook
+- China Warns of Disruption Over US AI Chip Curbs
+- Ceasefire Expires as Explosions Hit Kyiv
+- Finland Shoots Down Russian Cruise Missile</itunes:summary>
+<pubDate>Mon, 28 Dec 2026 09:40:48 +0800</pubDate>
+<guid isPermaLink="false">morning-news-2026-12-27</guid>
+<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-12-27.mp3" length="20049546" type="audio/mpeg"/>
+<itunes:duration>00:20:53</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Morning News - 2026-12-26</title>
 <description>Selected stories for today:
 - Food‑delivery riders see orders halve on Christmas
@@ -1448,40 +1482,6 @@ Page: https://www.undergroundgarage.com/shows-9-1/show-4-floating-crap-game</itu
 <guid isPermaLink="false">morning-news-2026-11-14</guid>
 <enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-11-14.mp3" length="18034982" type="audio/mpeg"/>
 <itunes:duration>00:18:47</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>Morning News - 2026-11-13</title>
-<description>Selected stories for today:
-- Megaspeed investigation and passport seizure
-- Singapore stance on export‑control evasion
-- Singapore Airlines to review feedback on new cabin products, business class colour scheme: CEO
-- New internship programme aims to draw more young Singaporeans into hawker trade
-- Data of over 4,000 healthcare, community care employees potentially accessed in AIC cybersecurity incident
-- PUB trials remote-controlled pump vehicle, road sensors to tackle flooding
-- Can Pulau Tekong help power Singapore without affecting military training?
-- First BTO exercise under raised income ceiling set to draw highest number of applications in two years
-- Israel says it was targeting a local Hamas commander
-- Ukraine families brace for toughest winter as power plant attacked
-- NVIDIA CEO Jensen Wong resigns, CFO Colette Kress named interim CEO
-- US envoys meet Putin to discuss Ukraine peace talks</description>
-<itunes:summary>Selected stories for today:
-- Megaspeed investigation and passport seizure
-- Singapore stance on export‑control evasion
-- Singapore Airlines to review feedback on new cabin products, business class colour scheme: CEO
-- New internship programme aims to draw more young Singaporeans into hawker trade
-- Data of over 4,000 healthcare, community care employees potentially accessed in AIC cybersecurity incident
-- PUB trials remote-controlled pump vehicle, road sensors to tackle flooding
-- Can Pulau Tekong help power Singapore without affecting military training?
-- First BTO exercise under raised income ceiling set to draw highest number of applications in two years
-- Israel says it was targeting a local Hamas commander
-- Ukraine families brace for toughest winter as power plant attacked
-- NVIDIA CEO Jensen Wong resigns, CFO Colette Kress named interim CEO
-- US envoys meet Putin to discuss Ukraine peace talks</itunes:summary>
-<pubDate>Fri, 13 Nov 2026 06:37:50 +0800</pubDate>
-<guid isPermaLink="false">morning-news-2026-11-13</guid>
-<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-11-13.mp3" length="13515590" type="audio/mpeg"/>
-<itunes:duration>00:14:05</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
 </channel>
