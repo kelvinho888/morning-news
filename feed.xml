@@ -13,6 +13,30 @@
 <itunes:owner><itunes:name>Morning News</itunes:name></itunes:owner>
 <itunes:image href="https://kelvinho888.github.io/morning-news/cover.jpg"/>
 <item>
+<title>Morning News - 2026-12-31</title>
+<description>Selected stories for today:
+- Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS
+- &#x27;Timely&#x27; for Jeffrey Siow to helm Budget 2027: PM Wong
+- Higher electricity and gas tariffs from January to March
+- NHG Health data breach: Healthier SG information of 246,000 people, including screening results, also accessed
+- Weaknesses in Maybank Singapore&#x27;s authentication process allowed cyberattacker to make unauthorised transactions: Authorities
+- Malaysia’s UMNO defers decision on Cabinet positions offered by PM Anwar to Jan 9
+- President Trump says U.S. launched airstrike on Cuba</description>
+<itunes:summary>Selected stories for today:
+- Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS
+- &#x27;Timely&#x27; for Jeffrey Siow to helm Budget 2027: PM Wong
+- Higher electricity and gas tariffs from January to March
+- NHG Health data breach: Healthier SG information of 246,000 people, including screening results, also accessed
+- Weaknesses in Maybank Singapore&#x27;s authentication process allowed cyberattacker to make unauthorised transactions: Authorities
+- Malaysia’s UMNO defers decision on Cabinet positions offered by PM Anwar to Jan 9
+- President Trump says U.S. launched airstrike on Cuba</itunes:summary>
+<pubDate>Thu, 31 Dec 2026 09:21:23 +0800</pubDate>
+<guid isPermaLink="false">morning-news-2026-12-31</guid>
+<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-12-31.mp3" length="7006293" type="audio/mpeg"/>
+<itunes:duration>00:07:18</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Morning News - 2026-12-29</title>
 <description>Selected stories for today:
 - Maybank Singapore hit by cyber breach; S$227,000 in unauthorised fund transfers detected
@@ -1426,42 +1450,6 @@ Page: https://www.undergroundgarage.com/shows-9-1/show-5-our-man-flint</itunes:s
 <guid isPermaLink="false">morning-news-2026-11-16</guid>
 <enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-11-16.mp3" length="20394362" type="audio/mpeg"/>
 <itunes:duration>00:21:15</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>Morning News - 2026-11-15</title>
-<description>Selected stories for today:
-- Records of about 140,000 migrant workers exposed in Fullerton Health&#x27;s recent data breach
-- Singapore government’s Outlook services fully restored after global Microsoft outage
-- NVIDIA fallout hits Singapore‑based Megaspeed
-- ASEAN countries sign world&#x27;s first region-wide digital economy pact, laying foundation for collaboration
-- BN-PN alliance scores landslide victory in Melaka polls, dealing another setback to PM Anwar
-- China, US discuss tariffs, farm trade at first trade council meeting
-- Trump, Xi, Putin to hold historic meeting in China: White House
-- Japan seeks to avoid snubbing PM Takahichi at APEC
-- Singapore weighs volunteer medical teams for Gaza
-- Walmart pre‑earnings outlook ahead of holiday season
-- BOE likely to raise rates again
-- Global electrification target 35% by 2035 faces pushback
-- Disney announces job cuts and extra week boost</description>
-<itunes:summary>Selected stories for today:
-- Records of about 140,000 migrant workers exposed in Fullerton Health&#x27;s recent data breach
-- Singapore government’s Outlook services fully restored after global Microsoft outage
-- NVIDIA fallout hits Singapore‑based Megaspeed
-- ASEAN countries sign world&#x27;s first region-wide digital economy pact, laying foundation for collaboration
-- BN-PN alliance scores landslide victory in Melaka polls, dealing another setback to PM Anwar
-- China, US discuss tariffs, farm trade at first trade council meeting
-- Trump, Xi, Putin to hold historic meeting in China: White House
-- Japan seeks to avoid snubbing PM Takahichi at APEC
-- Singapore weighs volunteer medical teams for Gaza
-- Walmart pre‑earnings outlook ahead of holiday season
-- BOE likely to raise rates again
-- Global electrification target 35% by 2035 faces pushback
-- Disney announces job cuts and extra week boost</itunes:summary>
-<pubDate>Sun, 15 Nov 2026 06:33:37 +0800</pubDate>
-<guid isPermaLink="false">morning-news-2026-11-15</guid>
-<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-11-15.mp3" length="17548478" type="audio/mpeg"/>
-<itunes:duration>00:18:17</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
 </channel>
