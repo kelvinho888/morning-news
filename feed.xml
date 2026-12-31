@@ -13,6 +13,30 @@
 <itunes:owner><itunes:name>Morning News</itunes:name></itunes:owner>
 <itunes:image href="https://kelvinho888.github.io/morning-news/cover.jpg"/>
 <item>
+<title>Morning News - 2027-01-01</title>
+<description>Selected stories for today:
+- Singapore mobilising all available resources to counter surge in cyberattacks: PM Wong
+- Johor Bahru-Singapore RTS Link completes systems testing, trial runs ahead of planned February 2027 opening
+- At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades
+- Xi says China attains year&#x27;s major economic goals, expects growth of about 4.6%
+- Trump signs legislation to ban Chinese cars through at least 2042
+- Trump airstrike on Cuba sparks debate and global reaction
+- 13 ships hit mines in Strait of Hormuz over two days</description>
+<itunes:summary>Selected stories for today:
+- Singapore mobilising all available resources to counter surge in cyberattacks: PM Wong
+- Johor Bahru-Singapore RTS Link completes systems testing, trial runs ahead of planned February 2027 opening
+- At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades
+- Xi says China attains year&#x27;s major economic goals, expects growth of about 4.6%
+- Trump signs legislation to ban Chinese cars through at least 2042
+- Trump airstrike on Cuba sparks debate and global reaction
+- 13 ships hit mines in Strait of Hormuz over two days</itunes:summary>
+<pubDate>Fri, 01 Jan 2027 07:55:14 +0800</pubDate>
+<guid isPermaLink="false">morning-news-2027-01-01</guid>
+<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2027-01-01.mp3" length="7260831" type="audio/mpeg"/>
+<itunes:duration>00:07:34</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
 <title>Morning News - 2026-12-31</title>
 <description>Selected stories for today:
 - Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS
@@ -1406,50 +1430,6 @@ Page: https://www.undergroundgarage.com/shows-9-1/show-5-our-man-flint</itunes:s
 <guid isPermaLink="false">morning-news-2026-11-17</guid>
 <enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-11-17.mp3" length="17215364" type="audio/mpeg"/>
 <itunes:duration>00:17:56</itunes:duration>
-<itunes:explicit>false</itunes:explicit>
-</item>
-<item>
-<title>Morning News - 2026-11-16</title>
-<description>Selected stories for today:
-- PM Wong says ASEAN has potential to grow
-- Records of about 140,000 migrant workers exposed in Fullerton Health&#x27;s recent data breach
-- Nvidia-Megaspeed saga could squeeze Singapore&#x27;s room in chips space, slow things for firms: Analysts
-- Zero Waste Hubs to roll out across Singapore by 2028
-- preview this week&#x27;s APEC summit in Shenzhen China
-- Singapore defence ties with Australia highlighted in Exercise Trident
-- Singapore looks forward to closer cooperation with Brazil
-- ASEAN countries sign world&#x27;s first region-wide digital economy pact, laying foundation for collaboration
-- Indonesia President Prabowo apologises to Singapore, Malaysia over transboundary haze
-- BN-PN alliance scores landslide victory in Melaka polls, dealing another setback to PM Anwar
-- China, US discuss tariffs, farm trade at first trade council meeting
-- APEC Apex Summit in China
-- Nvidia CEO resignation and upcoming earnings
-- China can turn rare‑earth supply on and off
-- AI adoption raises labour market concerns
-- Bank of England likely to raise rates again
-- UK GDP growth and AI impact</description>
-<itunes:summary>Selected stories for today:
-- PM Wong says ASEAN has potential to grow
-- Records of about 140,000 migrant workers exposed in Fullerton Health&#x27;s recent data breach
-- Nvidia-Megaspeed saga could squeeze Singapore&#x27;s room in chips space, slow things for firms: Analysts
-- Zero Waste Hubs to roll out across Singapore by 2028
-- preview this week&#x27;s APEC summit in Shenzhen China
-- Singapore defence ties with Australia highlighted in Exercise Trident
-- Singapore looks forward to closer cooperation with Brazil
-- ASEAN countries sign world&#x27;s first region-wide digital economy pact, laying foundation for collaboration
-- Indonesia President Prabowo apologises to Singapore, Malaysia over transboundary haze
-- BN-PN alliance scores landslide victory in Melaka polls, dealing another setback to PM Anwar
-- China, US discuss tariffs, farm trade at first trade council meeting
-- APEC Apex Summit in China
-- Nvidia CEO resignation and upcoming earnings
-- China can turn rare‑earth supply on and off
-- AI adoption raises labour market concerns
-- Bank of England likely to raise rates again
-- UK GDP growth and AI impact</itunes:summary>
-<pubDate>Mon, 16 Nov 2026 06:28:40 +0800</pubDate>
-<guid isPermaLink="false">morning-news-2026-11-16</guid>
-<enclosure url="https://kelvinho888.github.io/morning-news/episodes/Morning_News_2026-11-16.mp3" length="20394362" type="audio/mpeg"/>
-<itunes:duration>00:21:15</itunes:duration>
 <itunes:explicit>false</itunes:explicit>
 </item>
 </channel>
